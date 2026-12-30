@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Homa! 👋
 
-<!--
-**DatawithHoma/DatawithHoma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Power BI Enthusiast
 
-Here are some ideas to get you started:
+I'm currently developing my skills in data analytics and business intelligence through hands-on projects and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills & Tools
+
+- Power BI
+- SQL
+- Python
+- Data Visualization
+- Data Analysis
+
+### My Projects
+
+I'm building practical dashboards and exploring different datasets to improve my analytical and visualization skills.
+
+- Titanic Dashboard
+- AdventureWorks Dashboard
+- Chinook Dashboard
+- AP Database Dashboard
+- Pubs Database Dashboard
+
+### Currently Learning
+
+- Power BI
+- Data Analysis
+- SQL
+- Data Storytelling
+
+### Let's Connect
+
+Feel free to explore my repositories and follow my learning journey!
+
