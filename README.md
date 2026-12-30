@@ -18,7 +18,7 @@ Here are some of my hands-on data analytics projects:
 
 - [Titanic Dashboard](https://github.com/DatawithHoma/Titanic-PowerBI-dashboard)
 - [Tender Dashboard](https://github.com/DatawithHoma/Tender-Analysis-PowerBI-Dashboard)
-- [Chinook Dashboard]()
+- [Chinook Dashboard](https://github.com/DatawithHoma/Chinook-PowerBI-Dashboard)
 - [AP Database Dashboard]()
 - [Pubs Database Dashboard]()
 
