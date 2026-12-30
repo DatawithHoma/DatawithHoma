@@ -17,7 +17,7 @@ I'm currently developing my skills in data analytics and business intelligence t
 Here are some of my hands-on data analytics projects:
 
 - [Titanic Dashboard](https://github.com/DatawithHoma/Titanic-PowerBI-dashboard)
-- [AdventureWorks Dashboard]()
+- [Tender Dashboard](https://github.com/DatawithHoma/Tender-Analysis-PowerBI-Dashboard)
 - [Chinook Dashboard]()
 - [AP Database Dashboard]()
 - [Pubs Database Dashboard]()
