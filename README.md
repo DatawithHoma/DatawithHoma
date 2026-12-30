@@ -16,11 +16,11 @@ I'm currently developing my skills in data analytics and business intelligence t
 
 Here are some of my hands-on data analytics projects:
 
-- [Titanic Dashboard](لینک-Repository-Titanic)
-- [AdventureWorks Dashboard](لینک-Repository-AdventureWorks)
-- [Chinook Dashboard](لینک-Repository-Chinook)
-- [AP Database Dashboard](لینک-Repository-AP)
-- [Pubs Database Dashboard](لینک-Repository-Pubs)
+- [Titanic Dashboard](https://github.com/DatawithHoma/Titanic-PowerBI-dashboard)
+- [AdventureWorks Dashboard]()
+- [Chinook Dashboard]()
+- [AP Database Dashboard]()
+- [Pubs Database Dashboard]()
 
 ### Currently Learning
 
