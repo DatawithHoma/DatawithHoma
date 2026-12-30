@@ -14,13 +14,13 @@ I'm currently developing my skills in data analytics and business intelligence t
 
 ### My Projects
 
-I'm building practical dashboards and exploring different datasets to improve my analytical and visualization skills.
+Here are some of my hands-on data analytics projects:
 
-- Titanic Dashboard
-- AdventureWorks Dashboard
-- Chinook Dashboard
-- AP Database Dashboard
-- Pubs Database Dashboard
+- [Titanic Dashboard](لینک-Repository-Titanic)
+- [AdventureWorks Dashboard](لینک-Repository-AdventureWorks)
+- [Chinook Dashboard](لینک-Repository-Chinook)
+- [AP Database Dashboard](لینک-Repository-AP)
+- [Pubs Database Dashboard](لینک-Repository-Pubs)
 
 ### Currently Learning
 
