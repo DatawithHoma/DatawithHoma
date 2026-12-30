@@ -20,7 +20,7 @@ Here are some of my hands-on data analytics projects:
 - [Tender Dashboard](https://github.com/DatawithHoma/Tender-Analysis-PowerBI-Dashboard)
 - [Chinook Dashboard](https://github.com/DatawithHoma/Chinook-PowerBI-Dashboard)
 - [AP Database Dashboard](https://github.com/DatawithHoma/AP-Database-PowerBI-Dashboard)
-- [Pubs Database Dashboard]()
+- [Pubs Database Dashboard](https://github.com/DatawithHoma/Pubs-PowerBI-Dashboard)
 
 ### Currently Learning
 
